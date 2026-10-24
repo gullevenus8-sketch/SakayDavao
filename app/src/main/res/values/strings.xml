@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sakay Dabaw</string>
+
+
+    <string name="welcome_title">Angkas Anywhere!</string>
+    <string name="welcome_subtitle">Your ride, anytime, anywhere. Beat the traffic with the friendliest driver.</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="log_in">Log In</string>
+
+
+    <string name="create_account">Create Account</string>
+    <string name="signup_subtitle">Join Sakay Dabaw for fast &amp; safe motorcycle rides!</string>
+    <string name="full_name_label">Full Name</string>
+    <string name="full_name_hint">e.g. Venus M. Gulle</string>
+    <string name="phone_label">Phone Number</string>
+    <string name="phone_hint">e.g. 09171234567</string>
+    <string name="email_label">Email Address</string>
+    <string name="email_hint">e.g. venus@gmail.com</string>
+    <string name="password_label">Password</string>
+    <string name="password_hint">Minimum 8 characters</string>
+    <string name="confirm_password_label">Confirm Password</string>
+    <string name="confirm_password_hint">Repeat your password</string>
+    <string name="terms_agree">I agree to the Terms &amp; Privacy Policy</string>
+    <string name="create_account_btn">Create Account</string>
+    <string name="already_have_account">Already have an account? Log In</string>
+    <string name="brand_name">Sakay Dabaw</string>
+    <string name="or_continue_with">OR CONTINUE WITH</string>
+
+
+
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="login_subtitle">Login to access quick rides across town</string>
+    <string name="email_or_phone">Email or Phone Number</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="dont_have_account">Don\'t have an account? Sign Up</string>
+
+
+    <string name="mabuhay">Mabuhay!</string>
+    <string name="hello_placeholder">Hello, you!</string>
+    <string name="search_hint">Where are you going?</string>
+    <string name="book_a_ride">Book a Ride</string>
+    <string name="ride_history">Ride History</string>
+    <string name="saved_places">Saved Places</string>
+    <string name="promo">Promo</string>
+    <string name="promo_title">PROMO OF THE DAY</string>
+    <string name="promo_desc">Get ₱20 OFF your next ride!</string>
+    <string name="promo_code">Use code: SEP2026123</string>
+    <string name="available_drivers">Available Drivers Nearby</string>
+
+    <string name="davao_city_transit_map">Davao City Transit Map</string>
+    <string name="back">Back</string>
+    <string name="locate">Locate</string>
+    <string name="map_title">Davao City Transit Map</string>
+    <string name="no_internet">No internet connection. The map cannot load.</string>
+    <string name="map_failed">Map failed to load: %1$s</string>
+    <string name="notifications">Notifications</string>
+    <string name="map_search_hint">Search a place in Davao</string>
+    <string name="place_not_found">Place not found</string>
+    <string name="search_error">Search failed. Check your internet.</string>
+    <string name="location_denied">Location permission denied. Live location is off.</string>
+    <string name="title_driver">You Are</string>
+    <string name="Driver">Driver</string>
+    <string name="Commuter">Commuter></string>
+
+
+</resources>
