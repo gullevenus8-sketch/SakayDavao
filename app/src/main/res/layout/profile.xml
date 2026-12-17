@@ -41,21 +41,14 @@
                 android:textSize="14sp" />
 
             <!-- Green profile card -->
-            <com.google.android.material.card.MaterialCardView
+            <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="16dp"
                 android:layout_marginBottom="16dp"
-                app:cardBackgroundColor="#52A562"
-                app:cardCornerRadius="20dp"
-                app:cardElevation="0dp"
-                app:strokeWidth="0dp">
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="vertical"
-                    android:padding="16dp">
+                android:background="@drawable/bg_card_green"
+                android:orientation="vertical"
+                android:padding="16dp">
 
                     <!-- Avatar with white ring -->
                     <com.google.android.material.card.MaterialCardView
@@ -82,7 +75,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="12dp"
-                        android:text="User"
+                        android:text="Venus M. Gulle"
                         android:textColor="#FFFFFF"
                         android:textSize="20sp"
                         android:textStyle="bold" />
@@ -114,24 +107,12 @@
                             android:paddingTop="4dp"
                             android:paddingEnd="10dp"
                             android:paddingBottom="4dp"
-                            android:text="VERIFIED RIDER"
+                            android:text="VERIFIED COMMUTER"
                             android:textColor="#FFFFFF"
                             android:textSize="11sp"
                             android:textStyle="bold" />
                     </com.google.android.material.card.MaterialCardView>
-
-                    <ImageButton
-                        android:id="@+id/ivEdit"
-                        android:layout_width="48dp"
-                        android:layout_height="48dp"
-                        android:layout_marginTop="4dp"
-                        android:background="?attr/selectableItemBackgroundBorderless"
-                        android:contentDescription="Edit profile"
-                        android:padding="12dp"
-                        android:src="@drawable/edit"
-                        app:tint="#FFFFFF" />
                 </LinearLayout>
-            </com.google.android.material.card.MaterialCardView>
 
             <!-- Row 1: Personal information -->
             <com.google.android.material.card.MaterialCardView
@@ -168,7 +149,7 @@
                             android:layout_gravity="center"
                             android:importantForAccessibility="no"
                             android:src="@drawable/profile"
-                            app:tint="#52A562" />
+                            app:tint="#34A853" />
                     </com.google.android.material.card.MaterialCardView>
 
                     <LinearLayout
@@ -190,7 +171,7 @@
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="2dp"
-                            android:text="Phone, email and emergency contact"
+                            android:text="Phone, email &amp; emergency contact"
                             android:textColor="#5B6472"
                             android:textSize="12sp" />
                     </LinearLayout>
@@ -240,7 +221,7 @@
                             android:layout_gravity="center"
                             android:importantForAccessibility="no"
                             android:src="@drawable/shield_check"
-                            app:tint="#52A562" />
+                            app:tint="#34A853" />
                     </com.google.android.material.card.MaterialCardView>
 
                     <LinearLayout
@@ -253,7 +234,7 @@
                         <TextView
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:text="Safety and verification"
+                            android:text="Safety &amp; verification"
                             android:textColor="#1F2430"
                             android:textSize="15sp"
                             android:textStyle="bold" />
@@ -312,7 +293,7 @@
                             android:layout_gravity="center"
                             android:importantForAccessibility="no"
                             android:src="@drawable/wallet"
-                            app:tint="#52A562" />
+                            app:tint="#34A853" />
                     </com.google.android.material.card.MaterialCardView>
 
                     <LinearLayout
@@ -325,7 +306,7 @@
                         <TextView
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:text="Wallet and payment methods"
+                            android:text="Wallet &amp; payment methods"
                             android:textColor="#1F2430"
                             android:textSize="15sp"
                             android:textStyle="bold" />
@@ -334,7 +315,7 @@
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="2dp"
-                            android:text="Balance ₱580.00 • Linked methods &amp; history"
+                            android:text="Balance ₱580.00 • Linked methods &amp; transaction history"
                             android:textColor="#5B6472"
                             android:textSize="12sp" />
                     </LinearLayout>
@@ -349,12 +330,12 @@
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
 
-            <!-- Row 4: App settings -->
+            <!-- Row 4: Reliability score -->
             <com.google.android.material.card.MaterialCardView
-                android:id="@+id/rowSettings"
+                android:id="@+id/rowReliability"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginBottom="16dp"
+                android:layout_marginBottom="12dp"
                 android:clickable="true"
                 android:focusable="true"
                 app:cardBackgroundColor="#FFFFFF"
@@ -383,8 +364,8 @@
                             android:layout_height="24dp"
                             android:layout_gravity="center"
                             android:importantForAccessibility="no"
-                            android:src="@drawable/setting"
-                            app:tint="#52A562" />
+                            android:src="@drawable/shield_check"
+                            app:tint="#34A853" />
                     </com.google.android.material.card.MaterialCardView>
 
                     <LinearLayout
@@ -397,7 +378,7 @@
                         <TextView
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:text="App settings"
+                            android:text="Reliability score"
                             android:textColor="#1F2430"
                             android:textSize="15sp"
                             android:textStyle="bold" />
@@ -406,7 +387,79 @@
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="2dp"
-                            android:text="Language, privacy and support"
+                            android:text="84 / 100 • Good • Net money"
+                            android:textColor="#5B6472"
+                            android:textSize="12sp" />
+                    </LinearLayout>
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:layout_marginStart="8dp"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/chevron"
+                        app:tint="#5B6472" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Row 5: Penalties & appeals -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/rowPenalties"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:clickable="true"
+                android:focusable="true"
+                app:cardBackgroundColor="#FFFFFF"
+                app:cardCornerRadius="18dp"
+                app:cardElevation="0dp"
+                app:strokeColor="#DDE3EA"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="12dp">
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        app:cardBackgroundColor="#EAF5EC"
+                        app:cardCornerRadius="14dp"
+                        app:cardElevation="0dp"
+                        app:strokeWidth="0dp">
+
+                        <ImageView
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:layout_gravity="center"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/shield_check"
+                            app:tint="#34A853" />
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Penalties &amp; appeals"
+                            android:textColor="#1F2430"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="2dp"
+                            android:text="Reviewed decisions, recovery &amp; appeals"
                             android:textColor="#5B6472"
                             android:textSize="12sp" />
                     </LinearLayout>
@@ -434,7 +487,7 @@
                 android:textColor="#FFFFFF"
                 android:textSize="17sp"
                 android:textStyle="bold"
-                app:backgroundTint="#52A562"
+                app:backgroundTint="#34A853"
                 app:cornerRadius="16dp" />
 
         </LinearLayout>

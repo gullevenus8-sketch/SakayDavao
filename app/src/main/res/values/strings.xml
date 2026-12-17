@@ -61,7 +61,7 @@
     <string name="location_denied">Location permission denied. Live location is off.</string>
     <string name="title_driver">You Are</string>
     <string name="Driver">Driver</string>
-    <string name="Commuter">Commuter></string>
+    <string name="Commuter">Commuter</string>
 
 
 </resources>

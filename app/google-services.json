@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "440083419019",
+    "project_id": "sakaydabaw",
+    "storage_bucket": "sakaydabaw.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:440083419019:android:13f7703ee1038e3b28a98e",
+        "android_client_info": {
+          "package_name": "com.example.sakaydabaw"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBylswG0X6NPJnnDKrfeH0b9-_rB-vHOVY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

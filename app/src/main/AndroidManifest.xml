@@ -16,7 +16,6 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Sakaydabaw">
 
-
         <activity
             android:name=".WelcomeActivity"
             android:exported="true"
@@ -55,6 +54,48 @@
             android:exported="false" />
         <activity
             android:name=".SavedPlacesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PromosActivity"
+            android:exported="false" />
+        <activity
+            android:name=".NotificationsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".WalletActivity"
+            android:exported="false" />
+        <activity
+            android:name=".TermsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ConfirmBookingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DriverOnTheWayActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RideMessagesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RideCallActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RateRideActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ReportDriverActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PersonalInformationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SafetyVerificationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ReliabilityScoreActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RestoreAccessActivity"
             android:exported="false" />
         <activity
             android:name=".DriverHomeActivity"

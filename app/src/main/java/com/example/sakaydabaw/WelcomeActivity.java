@@ -13,20 +13,19 @@ public class WelcomeActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_welcome);
 
-        // Declare and find buttons directly inside onCreate (no "private" needed)
         Button btnSignUp = findViewById(R.id.btnSignUp);
         Button btnLogIn = findViewById(R.id.btnLogIn);
 
-        // Sign Up button click listener
-        btnSignUp.setOnClickListener(v -> {
-            Intent intent = new Intent(WelcomeActivity.this, SignUpActivity.class);
-            startActivity(intent);
-        });
+        if (btnSignUp != null) {
+            btnSignUp.setOnClickListener(v -> {
+                startActivity(new Intent(WelcomeActivity.this, SignUpActivity.class));
+            });
+        }
 
-        // Log In button click listener
-        btnLogIn.setOnClickListener(v -> {
-            Intent intent = new Intent(WelcomeActivity.this, LoginActivity.class);
-            startActivity(intent);
-        });
+        if (btnLogIn != null) {
+            btnLogIn.setOnClickListener(v -> {
+                startActivity(new Intent(WelcomeActivity.this, LoginActivity.class));
+            });
+        }
     }
 }

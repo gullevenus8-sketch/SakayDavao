@@ -6,18 +6,28 @@ import android.view.ViewGroup;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
+
+import com.google.android.material.button.MaterialButton;
+
 import java.util.List;
 
 public class DriverAdapter extends RecyclerView.Adapter<DriverAdapter.ViewHolder> {
 
     private List<Driver> drivers;
+    private OnRideClickListener onRideClickListener;
 
-    public DriverAdapter(List<Driver> drivers) {
+    public interface OnRideClickListener {
+        void onRideClick(Driver driver);
+    }
+
+    public DriverAdapter(List<Driver> drivers, OnRideClickListener listener) {
         this.drivers = drivers;
+        this.onRideClickListener = listener;
     }
 
     public static class ViewHolder extends RecyclerView.ViewHolder {
         TextView name, vehicle, rating, distance;
+        MaterialButton btnChoose;
 
         public ViewHolder(@NonNull View itemView) {
             super(itemView);
@@ -25,6 +35,7 @@ public class DriverAdapter extends RecyclerView.Adapter<DriverAdapter.ViewHolder
             vehicle = itemView.findViewById(R.id.tvDriverVehicle);
             rating = itemView.findViewById(R.id.tvDriverRating);
             distance = itemView.findViewById(R.id.tvDriverDistance);
+            btnChoose = itemView.findViewById(R.id.btnChoose);
         }
     }
 
@@ -43,6 +54,14 @@ public class DriverAdapter extends RecyclerView.Adapter<DriverAdapter.ViewHolder
         holder.vehicle.setText(driver.getVehicle());
         holder.rating.setText("★ " + driver.getRating());
         holder.distance.setText(driver.getDistance());
+
+        if (holder.btnChoose != null) {
+            holder.btnChoose.setOnClickListener(v -> {
+                if (onRideClickListener != null) {
+                    onRideClickListener.onRideClick(driver);
+                }
+            });
+        }
     }
 
     @Override

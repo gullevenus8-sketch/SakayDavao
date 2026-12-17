@@ -1,8 +1,20 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
     <style name="Base.Theme.Sakaydabaw" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Set this to match your desired background color (e.g., black or a custom color) -->
-        <item name="android:windowBackground">@color/brand_green</item>
+        <!-- Set window background to white to prevent any green flash on startup -->
+        <item name="android:windowBackground">@color/white</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowSplashScreenBackground" tools:targetApi="31">@color/brand_green</item>
+        <item name="android:windowSplashScreenAnimatedIcon" tools:targetApi="31">@drawable/logo_transparent</item>
     </style>
 
     <style name="Theme.Sakaydabaw" parent="Base.Theme.Sakaydabaw" />
+
+    <style name="ShapeAppearance.Material3.Corner.Top" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">16dp</item>
+        <item name="cornerSizeTopRight">16dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
 </resources>

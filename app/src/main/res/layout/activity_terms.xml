@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F9FA"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:paddingTop="20dp"
+        android:paddingBottom="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Terms &amp; Privacy Policy"
+            android:textColor="#2E7D32"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Light green card container matching screenshot -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="#A8E6CF"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="0dp"
+            app:strokeWidth="0dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:lineSpacingExtra="4dp"
+                    android:textColor="#1F2430"
+                    android:textSize="13sp"
+                    android:text="1. Our Service\nSakay Davao provides transit routes, estimated fares, and location data for Davao City jeepneys and buses. This information is for convenience only and is provided &quot;As-Is&quot;.\n\n2. Data We Collect\n• Location Data: We access your device's GPS (with your permission) to show nearby routes and stops.\n• Usage Information: We collect anonymous technical data to fix app crashes and improve navigation.\n\n3. Data Sharing\nWe do not sell your personal data. Anonymized data may be shared with analytics services purely to optimize local routing.\n\n4. Limitations\nWe are not liable for transit delays, schedule changes, or any issues encountered during your commute.\n\n5. Your Rights\nYou have the right to access, update, or request the deletion of your account and personal data at any time.\n\nBy tapping &quot;Continue&quot;, you agree to our Terms and acknowledge our Privacy Policy under the Philippine Data Privacy Act (RA 10173)." />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:gravity="end"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnContinueTerms"
+                        android:layout_width="wrap_content"
+                        android:layout_height="44dp"
+                        android:text="Continue →"
+                        android:textAllCaps="false"
+                        android:textColor="#2E7D32"
+                        android:textSize="15sp"
+                        android:textStyle="bold"
+                        app:backgroundTint="#FFFFFF"
+                        app:cornerRadius="22dp" />
+                </LinearLayout>
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+
+</ScrollView>

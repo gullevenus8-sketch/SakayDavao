@@ -70,14 +70,16 @@
         </LinearLayout>
     </LinearLayout>
 
-    <ImageButton
-        android:id="@+id/btnCall"
-        android:layout_width="44dp"
-        android:layout_height="44dp"
-        android:background="@drawable/bg_call"
-        android:padding="10dp"
-        android:src="@android:drawable/ic_menu_call"
-        app:tint="@color/brand_green"
-        android:contentDescription="Call" />
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnChoose"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:text="Ride"
+        android:textAllCaps="false"
+        android:textColor="#34A853"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        app:backgroundTint="#EAF5EC"
+        app:cornerRadius="18dp" />
 
 </LinearLayout>

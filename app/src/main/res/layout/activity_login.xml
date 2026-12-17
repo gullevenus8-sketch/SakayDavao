@@ -59,9 +59,11 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8dp"
                 android:autofillHints="emailAddress,phone"
-                android:background="@android:drawable/edit_text"
+                android:background="@drawable/bg_edit_text"
                 android:hint="@string/email_hint"
-                android:inputType="textEmailAddress|phone"
+                android:inputType="textEmailAddress"
+                android:textColor="@color/black"
+                android:textColorHint="@color/text_hint_gray"
                 android:padding="12dp" />
 
             <TextView
@@ -78,9 +80,11 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8dp"
                 android:autofillHints="password"
-                android:background="@android:drawable/edit_text"
+                android:background="@drawable/bg_edit_text"
                 android:hint="••••••••"
                 android:inputType="textPassword"
+                android:textColor="@color/black"
+                android:textColorHint="@color/text_hint_gray"
                 android:padding="12dp" />
 
             <com.google.android.material.button.MaterialButton
@@ -93,7 +97,7 @@
                 android:paddingEnd="0dp"
                 android:text="@string/forgot_password"
                 android:textAllCaps="false"
-                android:textColor="@color/black"/>
+                android:textColor="@color/brand_green"/>
 
             <Button
                 android:id="@+id/btnLogIn"
